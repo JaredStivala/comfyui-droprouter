@@ -76,7 +76,7 @@ def _message(response: requests.Response) -> str:
     except (ValueError, KeyError, TypeError):
         text = "No details."
     hint = {
-        401: " Check your DropRouter API key.",
+        401: " Create one at https://droprouter.com/#api-keys",
         402: " Check your balance at https://droprouter.com/#billing",
         409: " Run again to use the current price.",
     }.get(response.status_code, "")
