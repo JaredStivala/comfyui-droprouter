@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-droprouter"
+description = "Text, image and video nodes for the models on DropRouter, with one prepaid key."
+version = "1.0.0"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/JaredStivala/comfyui-droprouter"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+ignore = ["N999"]  # The repository name has a dash.
