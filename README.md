@@ -32,7 +32,7 @@ They are in the **DropRouter** group. Each model menu is the live list.
 
 DropRouter is a paid service with a prepaid balance. See [live prices](https://droprouter.com/models). New accounts can try any model with $1 of free credit, no card required, while credits last. The two nodes that upload an image need a topped-up balance.
 
-The nodes never repeat a paid request on their own. If you press Cancel after a job has started, DropRouter still finishes and charges it.
+The nodes never repeat a paid request on their own. If you press Cancel after a job has started, DropRouter may still finish and charge it.
 
 ## What it sends
 
